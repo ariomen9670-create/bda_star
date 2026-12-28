@@ -1,14 +1,15 @@
 # BHARAT DEFENCE ARCHIVE — Indian Defence Information & Technology Portal
 
-[![Visit Live Site](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-2ea44f?style=flat-square&logo=github)](https://ariomen9670-create.github.io/bda_star/)
+A responsive Indian Defence research and information portal combining a **full-screen 100vh WebGL curved-gallery glass-rim homepage** (`index.html`, featuring 10 motion posters) with archive pages covering **66 equipment platforms** (`45` Army, `11` Air Force, `10` Navy), **Military History (1947–2026)**, **Heroes of Bharat**, **2025–2026 defence news**, and **official X (Twitter) handles** for all three Indian Armed Forces — hosted statically on **GitHub Pages**.
+
+### [🌐 Visit Live Site](https://ariomen9670-create.github.io/bda_star/)
+
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-VISIT%20SITE-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://ariomen9670-create.github.io/bda_star/)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-r128-000000?style=flat-square&logo=three.js&logoColor=white)
-
-A responsive Indian Defence research and information portal combining a **full-screen 100vh WebGL curved-gallery glass-rim homepage** (`index.html`, featuring 10 motion posters) with archive pages covering **66 equipment platforms** (`45` Army, `11` Air Force, `10` Navy), **Military History (1947–2026)**, **Heroes of Bharat**, **2025–2026 defence news**, and **official X (Twitter) handles** for all three Indian Armed Forces — hosted statically on **GitHub Pages**.
-
-**Visit Site:** [https://ariomen9670-create.github.io/bda_star/](https://ariomen9670-create.github.io/bda_star/)
 
 > **Educational Disclaimer:** Bharat Defence Archive is an independent, unofficial, informational website created for public education and awareness. It is **not** affiliated with, endorsed by, or representing the Ministry of Defence, the Government of India, or the Indian Armed Forces. See [`pages/about.html`](./pages/about.html) for full photo attributions and sources.
 
